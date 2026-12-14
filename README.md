@@ -16,6 +16,8 @@ Replace `sample.json` with a JSON file following the same structure. The app pri
 
 Give two increasing [source milliseconds, reference milliseconds] pairs. The mapping is linear and can extrapolate. Use anchors bracketing the measurements for an interpolated estimate.
 
+Samples equal to either anchor return its exact reference timestamp. The report gives zero-based indices for samples that require extrapolation, in addition to their count.
+
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
